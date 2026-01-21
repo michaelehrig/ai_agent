@@ -13,7 +13,10 @@ def main():
         print('Example: python main.py "3 + 5"')
         return
 
-    expression = " ".join(sys.argv[1:])
+    expression_with_quotes = " ".join(sys.argv[1:])
+    # Remove leading and trailing quotes from the expression
+    expression = expression_with_quotes.strip('"')
+    
     try:
         result = calculator.evaluate(expression)
         if result is not None:

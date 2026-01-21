@@ -9,14 +9,28 @@ from config import system_prompt, model_name
 from functions.call_function import call_function, available_functions
 
 
-def generate_response(client, messages):
+def generate_response(client: genai.Client, messages: list):
+    """
+    Generates response from client with current set of messages.
+
+    Parameters
+    ----------
+    client : genai.Client
+        Client used.
+    message : list
+        list of messages used
+
+    Returns
+    -------
+    response
+        response from the model.
+    """
     response = client.models.generate_content(
         model=model_name, 
         contents=messages,
         config=types.GenerateContentConfig(
             tools=[available_functions], 
-            system_instruction=system_prompt, 
-            temperature=0
+            system_instruction=system_prompt,
         ),
     )
     return response

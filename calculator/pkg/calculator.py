@@ -9,10 +9,10 @@ class Calculator:
             "/": lambda a, b: a / b,
         }
         self.precedence = {
-            "+": 2,
-            "-": 1,
-            "*": 3,
-            "/": 2,
+            "+": 3,
+            "-": 5,
+            "*": 1,
+            "/": 4,
         }
 
     def evaluate(self, expression):

@@ -16,8 +16,8 @@ def call_function(function_call: dict, verbose: bool = False) -> types.Content:
 
     Returns
     -------
-    str
-        Content of the folder or error message.
+    types.Content
+        the function response or an error response.
     """
     
     # Output if verbose

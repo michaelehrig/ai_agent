@@ -8,6 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# environment files
 .env
 
 # test files

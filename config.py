@@ -1,5 +1,5 @@
 MAX_CHARS = 10000
-WORKING_DIRECTORY = "./calculator"
+WORKING_DIRECTORY = "./AI_functions"
 
 model_name = "gemini-2.5-flash"
 
